@@ -299,6 +299,7 @@
       var v=c[el.getAttribute("data-c")];
       if(typeof v==="string"&&v!=="")el.textContent=v;
     });
+    document.querySelectorAll("[data-calendly]").forEach(function(a){if(/^https:\/\//.test(c.calendly||"")){a.href=c.calendly;a.hidden=false}});
     var wa=String(c.whatsapp||"").replace(/\D/g,"");
     if(wa)document.querySelectorAll('a[href^="https://wa.me/"]').forEach(function(a){
       a.href=a.href.replace(/wa\.me\/\d+/,"wa.me/"+wa).replace(/\b\d+(-|%20)record/,(c.sample||"100")+"$1record");
