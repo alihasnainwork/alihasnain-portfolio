@@ -253,3 +253,7 @@ small,.price-tag,.work-badge,.current-label,.current-live,.dashboard-note,.onlin
 @media(max-width:720px){.about-photo{width:min(78%,260px)}}
 
 [hidden]{display:none!important}
+
+/* Service card icons (SVG) */
+.service-icon{width:54px;height:54px;border-radius:16px}
+.service-icon svg{width:27px;height:27px;display:block}
