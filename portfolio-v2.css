@@ -235,7 +235,13 @@
 
 
 /* ===== Audit fixes: touch targets, readable small text ===== */
-.service-card>a{display:inline-flex;align-items:center;min-height:44px;padding:8px 0}
+.service-card a{display:inline-flex;align-items:center;gap:4px;min-height:44px;padding:8px 0;color:#076f62;font-size:13px}
+.service-card a:hover{text-decoration:underline;text-underline-offset:4px}
+.service-choices{display:flex;flex-wrap:wrap;column-gap:14px}
+.service-card{display:flex;flex-direction:column;align-items:flex-start}
+.service-card>p{margin:6px 0 10px;color:#4d6574}
+.service-card>a,.service-choices{margin-top:auto}
+
 footer a{display:inline-block;padding:9px 0}
 .faq-grid summary{padding-top:15px;padding-bottom:15px;min-height:48px}
 .contact-method{min-height:48px}
