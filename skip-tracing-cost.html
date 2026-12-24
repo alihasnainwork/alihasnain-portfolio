@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en-US"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skip Tracing Cost per Match & Calculator | Ali Hasnain</title>
+<meta name="description" content="Compare pay-per-match and per-row skip tracing costs with a free calculator. See how email-only matches affect the cost per phone record."><link rel="canonical" href="https://alihasnainvaservices.site/skip-tracing-cost.html">
+<meta property="og:title" content="How Much Does Real Estate Skip Tracing Cost?"><meta property="og:description" content="Compare pay-per-match and per-row skip tracing costs with a free calculator. See how email-only matches affect the cost per phone record."><meta property="og:url" content="https://alihasnainvaservices.site/skip-tracing-cost.html"><meta property="og:type" content="article"><meta property="og:image" content="https://alihasnainvaservices.site/assets/og-card.jpg">
+<link rel="icon" href="/assets/ali-brand-mark.webp">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"How Much Does Real Estate Skip Tracing Cost?","description":"Compare pay-per-match and per-row skip tracing costs with a free calculator. See how email-only matches affect the cost per phone record.","url":"https://alihasnainvaservices.site/skip-tracing-cost.html","mainEntityOfPage":"https://alihasnainvaservices.site/skip-tracing-cost.html","author":{"@type":"Person","name":"Ali Hasnain","url":"https://alihasnainvaservices.site/"},"inLanguage":"en-US","image":"https://alihasnainvaservices.site/assets/og-card.jpg","datePublished":"2026-12-24"}</script>
+<style>
+@font-face{font-family:Inter;src:url(/assets/fonts/inter-latin-var.woff2);font-display:swap}
+*{box-sizing:border-box}body{margin:0;color:#102b47;background:#fcfefd;font:17px/1.72 Inter,Arial,sans-serif}header,footer{background:#102b47;color:white;padding:1.2rem 6%;display:flex;flex-wrap:wrap;gap:1rem;align-items:center}header a,footer a{color:white;font-weight:600}header a:first-child{margin-right:auto;text-decoration:none}main{width:min(740px,90%);margin:3rem auto}h1,h2{line-height:1.16;letter-spacing:-.035em}h1{font-size:clamp(2.2rem,6vw,3.65rem);margin:.6em 0 .4em}h2{font-size:1.65rem;margin-top:2em}small,a{color:#006854}a{text-underline-offset:4px}li{margin:.65em 0}ol,ul{padding-left:1.4em}aside,form{padding:1.3em;background:#e8f6f2;border-radius:14px;margin:1.5em 0}label{display:block;font-size:.95em}input{display:block;padding:.55em;width:100%;font:inherit;border:1px solid #708f92;border-radius:6px;margin-bottom:.75em}output{display:block;font-weight:650}.cta{display:inline-block;border-radius:8px;background:#006854;padding:.75em 1em;color:white;font-weight:bold;text-decoration:none}hr{border:0;border-top:1px solid #bfd7d2;margin:2em 0}
+</style></head><body><header><a href="/">Ali Hasnain VA Services</a><a href="/services/skip-tracing.html">Skip tracing</a><a href="/pricing.html">Pricing</a></header>
+<main><article><small>US REAL ESTATE &nbsp; / &nbsp; INVESTOR GUIDES</small>
+<h1>How Much Does Real Estate Skip Tracing Cost?</h1><small>By Ali Hasnain · December 24, 2026</small>
+<p>At $0.25 per matched record, a 400-row list with 300 matches costs $75. If only 250 of those matches include a phone number, each row with a phone costs $0.30. That second figure matters when your team needs phone numbers.</p>
+<p>My <a href="/pricing.html">published starting rates</a> are $0.25 per match for up to 1,000 rows and $0.18 for batches starting at 1,001. Confirm pricing for 5,000 or more. A match means at least one phone number or email was found for the owner. Multiple numbers on one matched row still count as one match.</p>
+<h2>Skip tracing cost calculator</h2>
+<p>Use your sample results or try the example below. Change the rate to match your quote. All calculations stay in your browser.</p>
+<form id="calc" onsubmit="return false">
+<label>Total property rows<input type="number" required min="1" value="400"></label>
+<label>Matched rows, including email only<input type="number" required min="0" value="300"></label>
+<label>Matched rows with a phone number<input type="number" required min="0" value="250"></label>
+<label>Quoted price per match (USD)<input type="number" required min="0" step="0.001" value="0.25"></label>
+<output aria-live="polite">$75.00 total · 75% matched · $0.30 per row with a phone</output>
+</form>
+<script>
+const form=document.getElementById('calc'), result=form.querySelector('output');
+function total(){
+const fields=Array.from(form.querySelectorAll('input'));
+const [rows,matches,phones,rate]=fields.map(x=>x.valueAsNumber);
+if(fields.some(x=>!x.validity.valid)||matches>rows||phones>matches){result.textContent='Check the counts. Phone rows must fit within matches, and matches within total rows.';return;}
+const bill=matches*rate;
+result.textContent='$'+bill.toFixed(2)+' total · '+(100*matches/rows).toFixed(1)+'% matched · '+(phones?'$'+(bill/phones).toFixed(2)+' per row with a phone':'No phone rows')+' · '+(matches-phones)+' email only';
+}
+form.addEventListener('input',total);total();
+</script>
+<h2>When is a per-row quote cheaper?</h2>
+<p>Suppose a second provider quotes $0.20 per submitted row. For the same 400 rows, that costs $80 regardless of results. Divide $80 by $0.25 to find the break-even point of 320 matches. Below 320, the pay-per-match bill is lower. Above 320, the flat bill is lower. This example assumes the same fields and quality from both providers.</p>
+<h2>Check a sample before comparing prices</h2>
+<ol><li>Give each provider the same mix of property types and counties. Include LLCs if you regularly work with them.</li>
+<li>Separate phone matches, email-only matches and missing results. A phone match alone tells you nothing about whether someone answered or whether you reached the owner.</li>
+<li>Compare against your existing records. If 50 of the 250 phone rows were already in your CRM, the $75 bought 200 new phone rows at about $0.38 each. Run a <a href="/services/crm-management.html">CRM duplicate check</a> before the next batch.</li></ol>
+<h2>Which work belongs in the quote?</h2>
+<p><a href="/services/skip-tracing.html">Property skip tracing</a> starts with a list. If you need to identify buyers or build a list of investor businesses first, ask for <a href="/services/lead-generation.html">prospect list building</a>. For a new market, <a href="/services/web-market-research.html">market research</a> can document sources and selection criteria. Keep weekly spreadsheet updates and <a href="/services/virtual-assistant.html">ongoing admin support</a> separate so you can compare tracing fees fairly.</p>
+<hr><p>Read next &nbsp; <a href="/skip-tracing-list-template.html">How to Prepare a US Property List for Skip Tracing</a></p>
+<aside><strong>Have a US property list?</strong><p>Tell me the county, number of rows and fields you need. Start with a one-time free sample of up to 100 records. Leave personal records out of the initial message.</p><a class="cta" href="/#contact">Request a skip tracing sample →</a></aside></article></main>
+<footer><a href="/#services">All services</a><a href="/privacy.html">Privacy</a><a href="/">Home</a></footer></body></html>
