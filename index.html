@@ -51,9 +51,58 @@
 }
 </script>
 
-</head><body>
+<link rel="stylesheet" href="/site-nav.css?v=1"></head><body>
 <a href="#main" class="skip-link">Skip to content</a>
-<header class="site-header"><div class="wrap nav"><a class="brand" href="#home" aria-label="Ali Hasnain home"><img src="assets/ali-brand-mark.webp" width="43" height="43" alt="Ali Hasnain VA Services logo"><span>Ali Hasnain<small>VA SERVICES</small></span></a><button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-items">☰ <span class="sr-only">Toggle navigation</span></button><nav id="nav-items" aria-label="Primary navigation"><a href="services/skip-tracing.html">Skip Tracing</a><a href="#services">Services</a><a href="pricing.html">Pricing</a><a href="#quality">How I Check</a><a href="#reviews">Reviews</a><a href="#faq">FAQs</a><a href="#contact" class="btn btn-green">Get Free Sample ↗</a></nav></div></header>
+<header id="ah-top"><div class="ah-row">
+<a id="ah-brand" href="/" aria-label="Ali Hasnain home"><img src="/assets/ali-brand-mark.webp" width="44" height="44" alt=""><span>Ali Hasnain<small>VA SERVICES</small></span></a>
+<input type="checkbox" id="ah-switch" aria-controls="ah-links"><label for="ah-switch">Menu</label>
+<nav id="ah-links" aria-label="Primary navigation">
+<a href="/services/skip-tracing.html">Skip Tracing</a>
+<details name="ah-nav"><summary>Services</summary><div class="ah-list">
+<a href="/services/skip-tracing.html">Real Estate Skip Tracing</a>
+<a href="/services/lead-generation.html">Lead Generation</a>
+<a href="/services/real-estate-va.html">Real Estate VA</a>
+<a href="/services/property-lead-research.html">Property Lead Research</a>
+<a href="/services/crm-management.html">CRM Management</a>
+<a href="/services/data-entry.html">Data Entry</a>
+<a href="/services/web-market-research.html">Web &amp; Market Research</a>
+<a href="/services/virtual-assistant.html">Virtual Assistant</a>
+<a href="/services/pdf-conversion.html">PDF Conversion</a>
+<a href="/#services">View All Services</a>
+</div></details>
+<a href="/pricing.html">Pricing</a>
+<details name="ah-nav"><summary>Guides &amp; Tools</summary><div class="ah-list">
+<a href="/skip-tracing-cost.html">Skip Tracing Cost Calculator</a>
+<a href="/skip-tracing-list-template.html">Property List Template</a>
+<a href="/skip-tracing-accuracy.html">Skip Tracing Accuracy Test</a>
+<a href="/absentee-owner-skip-tracing.html">Absentee Owner Guide</a>
+<a href="/llc-skip-tracing.html">LLC Skip Tracing Guide</a>
+<a href="/privacy.html">Privacy Policy</a>
+</div></details>
+<a href="/#quality">How I Check</a><a href="/#reviews">Reviews</a><a href="/#faq">FAQs</a>
+<a id="ah-sample" href="/#contact">Get Free Sample ↗</a>
+</nav></div></header>
+<script>
+(() => {
+  const bar=document.getElementById('ah-top'), toggle=bar.querySelector('#ah-switch');
+  const groups=Array.from(bar.querySelectorAll('details'));
+  function closeMenus(){toggle.checked=false;groups.forEach(g=>g.open=false)}
+  bar.querySelectorAll('a').forEach(a=>{
+    if(!a.hash && a.pathname===location.pathname)a.setAttribute('aria-current','page');
+  });
+  document.addEventListener('click',e=>{if(!bar.contains(e.target)||e.target.closest('a'))closeMenus()});
+  document.addEventListener('focusin',e=>{if(!bar.contains(e.target))closeMenus()});
+  document.addEventListener('keydown',e=>{
+    if(e.key!=='Escape')return;
+    const open=groups.find(g=>g.open);
+    if(open){open.open=false;open.querySelector('summary').focus()}
+    else if(toggle.checked){closeMenus();toggle.focus()}
+  });
+  toggle.onchange=()=>{if(!toggle.checked)closeMenus()};
+  window.addEventListener('pageshow',closeMenus);
+})();
+</script>
+
 <main id="main">
 <section class="hero" id="home"><div class="wrap hero-content"><div><div class="overline"><span class="online-dot"></span> TAKING NEW CLIENTS · US HOURS OVERLAP</div><h1>Skip tracing &amp; lead lists <em>for real estate investors.</em></h1><p>I help US wholesalers and investors get accurate owner contact data and clean, ready-to-use lead files, so your team spends time talking to sellers instead of hunting for phone numbers. I have processed over 1 million skip tracing records.</p><div class="hero-actions"><a class="btn btn-green" href="#contact">Get a Free 100-Record Sample <span>↗</span></a><a class="btn btn-glass" href="pricing.html">See Pricing</a></div><div class="hero-tags"><span>✓ Owner name matched to the address</span><span>✓ CSV ready for your CRM or dialer</span><span>✓ Paid trial, no long contract</span></div></div>
 <div class="dashboard" aria-label="Example of delivered skip tracing file fields"><div class="dashboard-head"><div><strong>What your file includes</strong><small>Example fields, not real client data</small></div><span class="online-status">CSV / Excel</span></div><div class="dashboard-metrics"><div><small>Records processed</small><strong data-countup>1M+</strong></div><div><small>Delivery format</small><strong>Your template</strong></div></div><h3>Typical columns</h3><div class="dash-task"><i>✓</i><span>Owner name &amp; mailing address</span><b>INCLUDED</b></div><div class="dash-task"><i>✓</i><span>Phone numbers &amp; emails found</span><b>INCLUDED</b></div><div class="dash-task"><i>✓</i><span>Duplicate &amp; bad-record flags</span><b>CHECKED</b></div><div class="dash-task"><i>✓</i><span>Source notes &amp; next action</span><b>CHECKED</b></div><small class="dashboard-note">Illustrative fields only. No client data is shown on this site.</small></div>
