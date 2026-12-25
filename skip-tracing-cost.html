@@ -9,7 +9,56 @@
 <style>
 @font-face{font-family:Inter;src:url(/assets/fonts/inter-latin-var.woff2);font-display:swap}
 *{box-sizing:border-box}body{margin:0;color:#102b47;background:#fcfefd;font:17px/1.72 Inter,Arial,sans-serif}header,footer{background:#102b47;color:white;padding:1.2rem 6%;display:flex;flex-wrap:wrap;gap:1rem;align-items:center}header a,footer a{color:white;font-weight:600}header a:first-child{margin-right:auto;text-decoration:none}main{width:min(740px,90%);margin:3rem auto}h1,h2{line-height:1.16;letter-spacing:-.035em}h1{font-size:clamp(2.2rem,6vw,3.65rem);margin:.6em 0 .4em}h2{font-size:1.65rem;margin-top:2em}small,a{color:#006854}a{text-underline-offset:4px}li{margin:.65em 0}ol,ul{padding-left:1.4em}aside,form{padding:1.3em;background:#e8f6f2;border-radius:14px;margin:1.5em 0}label{display:block;font-size:.95em}input{display:block;padding:.55em;width:100%;font:inherit;border:1px solid #708f92;border-radius:6px;margin-bottom:.75em}output{display:block;font-weight:650}.cta{display:inline-block;border-radius:8px;background:#006854;padding:.75em 1em;color:white;font-weight:bold;text-decoration:none}hr{border:0;border-top:1px solid #bfd7d2;margin:2em 0}
-</style></head><body><header><a href="/">Ali Hasnain VA Services</a><a href="/services/skip-tracing.html">Skip tracing</a><a href="/pricing.html">Pricing</a></header>
+</style><link rel="stylesheet" href="/site-nav.css?v=1"></head><body><header id="ah-top"><div class="ah-row">
+<a id="ah-brand" href="/" aria-label="Ali Hasnain home"><img src="/assets/ali-brand-mark.webp" width="44" height="44" alt=""><span>Ali Hasnain<small>VA SERVICES</small></span></a>
+<input type="checkbox" id="ah-switch" aria-controls="ah-links"><label for="ah-switch">Menu</label>
+<nav id="ah-links" aria-label="Primary navigation">
+<a href="/services/skip-tracing.html">Skip Tracing</a>
+<details name="ah-nav"><summary>Services</summary><div class="ah-list">
+<a href="/services/skip-tracing.html">Real Estate Skip Tracing</a>
+<a href="/services/lead-generation.html">Lead Generation</a>
+<a href="/services/real-estate-va.html">Real Estate VA</a>
+<a href="/services/property-lead-research.html">Property Lead Research</a>
+<a href="/services/crm-management.html">CRM Management</a>
+<a href="/services/data-entry.html">Data Entry</a>
+<a href="/services/web-market-research.html">Web &amp; Market Research</a>
+<a href="/services/virtual-assistant.html">Virtual Assistant</a>
+<a href="/services/pdf-conversion.html">PDF Conversion</a>
+<a href="/#services">View All Services</a>
+</div></details>
+<a href="/pricing.html">Pricing</a>
+<details name="ah-nav"><summary>Guides &amp; Tools</summary><div class="ah-list">
+<a href="/skip-tracing-cost.html">Skip Tracing Cost Calculator</a>
+<a href="/skip-tracing-list-template.html">Property List Template</a>
+<a href="/skip-tracing-accuracy.html">Skip Tracing Accuracy Test</a>
+<a href="/absentee-owner-skip-tracing.html">Absentee Owner Guide</a>
+<a href="/llc-skip-tracing.html">LLC Skip Tracing Guide</a>
+<a href="/privacy.html">Privacy Policy</a>
+</div></details>
+<a href="/#quality">How I Check</a><a href="/#reviews">Reviews</a><a href="/#faq">FAQs</a>
+<a id="ah-sample" href="/#contact">Get Free Sample ↗</a>
+</nav></div></header>
+<script>
+(() => {
+  const bar=document.getElementById('ah-top'), toggle=bar.querySelector('#ah-switch');
+  const groups=Array.from(bar.querySelectorAll('details'));
+  function closeMenus(){toggle.checked=false;groups.forEach(g=>g.open=false)}
+  bar.querySelectorAll('a').forEach(a=>{
+    if(!a.hash && a.pathname===location.pathname)a.setAttribute('aria-current','page');
+  });
+  document.addEventListener('click',e=>{if(!bar.contains(e.target)||e.target.closest('a'))closeMenus()});
+  document.addEventListener('focusin',e=>{if(!bar.contains(e.target))closeMenus()});
+  document.addEventListener('keydown',e=>{
+    if(e.key!=='Escape')return;
+    const open=groups.find(g=>g.open);
+    if(open){open.open=false;open.querySelector('summary').focus()}
+    else if(toggle.checked){closeMenus();toggle.focus()}
+  });
+  toggle.onchange=()=>{if(!toggle.checked)closeMenus()};
+  window.addEventListener('pageshow',closeMenus);
+})();
+</script>
+
 <main><article><small>US REAL ESTATE &nbsp; / &nbsp; INVESTOR GUIDES</small>
 <h1>How Much Does Real Estate Skip Tracing Cost?</h1><small>By Ali Hasnain · December 24, 2026</small>
 <p>At $0.25 per matched record, a 400-row list with 300 matches costs $75. If only 250 of those matches include a phone number, each row with a phone costs $0.30. That second figure matters when your team needs phone numbers.</p>
