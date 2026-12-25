@@ -37,7 +37,56 @@
   ]
 }
 </script>
-</head><body><a href="#main" class="skip-link">Skip to content</a><header class="site-header"><div class="wrap nav"><a class="brand" href="/"><img src="../assets/ali-brand-mark.webp" alt="Ali Hasnain logo" width="43" height="43"><span>Ali Hasnain<small>VA SERVICES</small></span></a><button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-items">☰ <span class="sr-only">Toggle navigation</span></button><nav id="nav-items" aria-label="Primary navigation"><a href="../services/skip-tracing.html">Skip Tracing</a><a href="/#services">Services</a><a href="../pricing.html">Pricing</a><a href="/#reviews">Reviews</a><a class="btn btn-green" href="/#contact">Get Free Sample ↗</a></nav></div></header><main id="main"><section class="detail-hero"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Real estate skip tracing</span></nav><h1>Skip Tracing for Real Estate Investors</h1><p>Send a US property list and get a CSV or Excel file with the owner contacts I find. I flag missing results and charge only for matched records.</p><div class="detail-actions"><a class="btn btn-green" href="/#contact">Get a Free <span data-c="sample">100</span>-Record Sample ↗</a><a class="btn btn-glass" href="../pricing.html">See Pricing</a></div></div></section><section class="detail-body"><div class="wrap"><div class="reveal"><span class="eyebrow">WHAT'S INCLUDED</span><h2>What your <em>skip tracing file</em> includes</h2><p class="lead">I check the owner name against the property address and organize the results for your CRM or dialer. View the <a href="/#skip-tracing-sample">sample skip tracing spreadsheet</a> with fictional records.</p></div><div class="detail-grid">
+<link rel="stylesheet" href="/site-nav.css?v=1"></head><body><a href="#main" class="skip-link">Skip to content</a><header id="ah-top"><div class="ah-row">
+<a id="ah-brand" href="/" aria-label="Ali Hasnain home"><img src="/assets/ali-brand-mark.webp" width="44" height="44" alt=""><span>Ali Hasnain<small>VA SERVICES</small></span></a>
+<input type="checkbox" id="ah-switch" aria-controls="ah-links"><label for="ah-switch">Menu</label>
+<nav id="ah-links" aria-label="Primary navigation">
+<a href="/services/skip-tracing.html">Skip Tracing</a>
+<details name="ah-nav"><summary>Services</summary><div class="ah-list">
+<a href="/services/skip-tracing.html">Real Estate Skip Tracing</a>
+<a href="/services/lead-generation.html">Lead Generation</a>
+<a href="/services/real-estate-va.html">Real Estate VA</a>
+<a href="/services/property-lead-research.html">Property Lead Research</a>
+<a href="/services/crm-management.html">CRM Management</a>
+<a href="/services/data-entry.html">Data Entry</a>
+<a href="/services/web-market-research.html">Web &amp; Market Research</a>
+<a href="/services/virtual-assistant.html">Virtual Assistant</a>
+<a href="/services/pdf-conversion.html">PDF Conversion</a>
+<a href="/#services">View All Services</a>
+</div></details>
+<a href="/pricing.html">Pricing</a>
+<details name="ah-nav"><summary>Guides &amp; Tools</summary><div class="ah-list">
+<a href="/skip-tracing-cost.html">Skip Tracing Cost Calculator</a>
+<a href="/skip-tracing-list-template.html">Property List Template</a>
+<a href="/skip-tracing-accuracy.html">Skip Tracing Accuracy Test</a>
+<a href="/absentee-owner-skip-tracing.html">Absentee Owner Guide</a>
+<a href="/llc-skip-tracing.html">LLC Skip Tracing Guide</a>
+<a href="/privacy.html">Privacy Policy</a>
+</div></details>
+<a href="/#quality">How I Check</a><a href="/#reviews">Reviews</a><a href="/#faq">FAQs</a>
+<a id="ah-sample" href="/#contact">Get Free Sample ↗</a>
+</nav></div></header>
+<script>
+(() => {
+  const bar=document.getElementById('ah-top'), toggle=bar.querySelector('#ah-switch');
+  const groups=Array.from(bar.querySelectorAll('details'));
+  function closeMenus(){toggle.checked=false;groups.forEach(g=>g.open=false)}
+  bar.querySelectorAll('a').forEach(a=>{
+    if(!a.hash && a.pathname===location.pathname)a.setAttribute('aria-current','page');
+  });
+  document.addEventListener('click',e=>{if(!bar.contains(e.target)||e.target.closest('a'))closeMenus()});
+  document.addEventListener('focusin',e=>{if(!bar.contains(e.target))closeMenus()});
+  document.addEventListener('keydown',e=>{
+    if(e.key!=='Escape')return;
+    const open=groups.find(g=>g.open);
+    if(open){open.open=false;open.querySelector('summary').focus()}
+    else if(toggle.checked){closeMenus();toggle.focus()}
+  });
+  toggle.onchange=()=>{if(!toggle.checked)closeMenus()};
+  window.addEventListener('pageshow',closeMenus);
+})();
+</script>
+<main id="main"><section class="detail-hero"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Real estate skip tracing</span></nav><h1>Skip Tracing for Real Estate Investors</h1><p>Send a US property list and get a CSV or Excel file with the owner contacts I find. I flag missing results and charge only for matched records.</p><div class="detail-actions"><a class="btn btn-green" href="/#contact">Get a Free <span data-c="sample">100</span>-Record Sample ↗</a><a class="btn btn-glass" href="../pricing.html">See Pricing</a></div></div></section><section class="detail-body"><div class="wrap"><div class="reveal"><span class="eyebrow">WHAT'S INCLUDED</span><h2>What your <em>skip tracing file</em> includes</h2><p class="lead">I check the owner name against the property address and organize the results for your CRM or dialer. View the <a href="/#skip-tracing-sample">sample skip tracing spreadsheet</a> with fictional records.</p></div><div class="detail-grid">
 <article class="detail-feature reveal"><span class="num">01 / RESEARCH</span><h3>Owner contact research</h3><p>Phone numbers, email addresses and mailing addresses traced for the owners on your list.</p></article>
 <article class="detail-feature reveal"><span class="num">02 / CLEANING</span><h3>Duplicate and bad-record checks</h3><p>Duplicates, mismatched names and obviously wrong records are flagged before delivery.</p></article>
 <article class="detail-feature reveal"><span class="num">03 / REPORTING</span><h3>Clear status on every row</h3><p>Each record is marked found or no result, so you know exactly what you received.</p></article>
