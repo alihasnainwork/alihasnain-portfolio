@@ -37,7 +37,56 @@
   ]
 }
 </script>
-</head><body><a href="#main" class="skip-link">Skip to content</a><header class="site-header"><div class="wrap nav"><a class="brand" href="/"><img src="../assets/ali-brand-mark.webp" alt="Ali Hasnain logo" width="43" height="43"><span>Ali Hasnain<small>VA SERVICES</small></span></a><button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-items">☰ <span class="sr-only">Toggle navigation</span></button><nav id="nav-items" aria-label="Primary navigation"><a href="skip-tracing.html">Skip Tracing</a><a href="/#services">Services</a><a href="../pricing.html">Pricing</a><a href="/#portfolio">Sample Work</a><a href="/#reviews">Reviews</a><a href="/#about">About</a><a class="btn btn-green" href="/#contact">Let's Talk ↗</a></nav></div></header><main id="main"><section class="detail-hero"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Web &amp; market research</span></nav><h1>Web Research &amp; Competitor Analysis</h1><p>I compare businesses, services and locations using public sources. You receive a spreadsheet with links you can use to check the findings.</p><div class="detail-actions"><a class="btn btn-green" href="mailto:ali@alihasnainvaservices.site?subject=Project%20inquiry%3A%20Web%20%26%20Market%20Research">Discuss Your Project ↗</a><a class="btn btn-glass" href="/#contact">Request a Quote</a><a class="btn btn-glass" href="../pricing.html">See Pricing</a></div><a class="detail-back" href="/#services">← All services</a></div></section><section class="detail-body" id="deliverables"><div class="wrap"><div class="reveal"><span class="eyebrow">WHAT'S INCLUDED</span><h2>What your <em>market comparison</em> includes</h2><p class="lead">We start with a question you want to answer, such as which competitors serve a specific area. I check each business against the same criteria so you can compare the results side by side.</p></div><div class="detail-grid"><article class="detail-feature reveal"><span class="num">01 / CAPABILITY</span><h3>Competitor research</h3><p>Competitors compared on the points you care about, such as services, pricing and location.</p></article><article class="detail-feature reveal"><span class="num">02 / CAPABILITY</span><h3>Business profile research</h3><p>Company profiles with website, contact and category details.</p></article><article class="detail-feature reveal"><span class="num">03 / CAPABILITY</span><h3>Market and location research</h3><p>Local or regional market information organized by area.</p></article><article class="detail-feature reveal"><span class="num">04 / CAPABILITY</span><h3>Source-linked summaries</h3><p>Every finding includes its source link so you can verify it quickly.</p></article></div></div></section><section class="detail-bottom"><div class="wrap detail-columns"><div class="reveal">
+<link rel="stylesheet" href="/site-nav.css?v=1"></head><body><a href="#main" class="skip-link">Skip to content</a><header id="ah-top"><div class="ah-row">
+<a id="ah-brand" href="/" aria-label="Ali Hasnain home"><img src="/assets/ali-brand-mark.webp" width="44" height="44" alt=""><span>Ali Hasnain<small>VA SERVICES</small></span></a>
+<input type="checkbox" id="ah-switch" aria-controls="ah-links"><label for="ah-switch">Menu</label>
+<nav id="ah-links" aria-label="Primary navigation">
+<a href="/services/skip-tracing.html">Skip Tracing</a>
+<details name="ah-nav"><summary>Services</summary><div class="ah-list">
+<a href="/services/skip-tracing.html">Real Estate Skip Tracing</a>
+<a href="/services/lead-generation.html">Lead Generation</a>
+<a href="/services/real-estate-va.html">Real Estate VA</a>
+<a href="/services/property-lead-research.html">Property Lead Research</a>
+<a href="/services/crm-management.html">CRM Management</a>
+<a href="/services/data-entry.html">Data Entry</a>
+<a href="/services/web-market-research.html">Web &amp; Market Research</a>
+<a href="/services/virtual-assistant.html">Virtual Assistant</a>
+<a href="/services/pdf-conversion.html">PDF Conversion</a>
+<a href="/#services">View All Services</a>
+</div></details>
+<a href="/pricing.html">Pricing</a>
+<details name="ah-nav"><summary>Guides &amp; Tools</summary><div class="ah-list">
+<a href="/skip-tracing-cost.html">Skip Tracing Cost Calculator</a>
+<a href="/skip-tracing-list-template.html">Property List Template</a>
+<a href="/skip-tracing-accuracy.html">Skip Tracing Accuracy Test</a>
+<a href="/absentee-owner-skip-tracing.html">Absentee Owner Guide</a>
+<a href="/llc-skip-tracing.html">LLC Skip Tracing Guide</a>
+<a href="/privacy.html">Privacy Policy</a>
+</div></details>
+<a href="/#quality">How I Check</a><a href="/#reviews">Reviews</a><a href="/#faq">FAQs</a>
+<a id="ah-sample" href="/#contact">Get Free Sample ↗</a>
+</nav></div></header>
+<script>
+(() => {
+  const bar=document.getElementById('ah-top'), toggle=bar.querySelector('#ah-switch');
+  const groups=Array.from(bar.querySelectorAll('details'));
+  function closeMenus(){toggle.checked=false;groups.forEach(g=>g.open=false)}
+  bar.querySelectorAll('a').forEach(a=>{
+    if(!a.hash && a.pathname===location.pathname)a.setAttribute('aria-current','page');
+  });
+  document.addEventListener('click',e=>{if(!bar.contains(e.target)||e.target.closest('a'))closeMenus()});
+  document.addEventListener('focusin',e=>{if(!bar.contains(e.target))closeMenus()});
+  document.addEventListener('keydown',e=>{
+    if(e.key!=='Escape')return;
+    const open=groups.find(g=>g.open);
+    if(open){open.open=false;open.querySelector('summary').focus()}
+    else if(toggle.checked){closeMenus();toggle.focus()}
+  });
+  toggle.onchange=()=>{if(!toggle.checked)closeMenus()};
+  window.addEventListener('pageshow',closeMenus);
+})();
+</script>
+<main id="main"><section class="detail-hero"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Web &amp; market research</span></nav><h1>Web Research &amp; Competitor Analysis</h1><p>I compare businesses, services and locations using public sources. You receive a spreadsheet with links you can use to check the findings.</p><div class="detail-actions"><a class="btn btn-green" href="mailto:ali@alihasnainvaservices.site?subject=Project%20inquiry%3A%20Web%20%26%20Market%20Research">Discuss Your Project ↗</a><a class="btn btn-glass" href="/#contact">Request a Quote</a><a class="btn btn-glass" href="../pricing.html">See Pricing</a></div><a class="detail-back" href="/#services">← All services</a></div></section><section class="detail-body" id="deliverables"><div class="wrap"><div class="reveal"><span class="eyebrow">WHAT'S INCLUDED</span><h2>What your <em>market comparison</em> includes</h2><p class="lead">We start with a question you want to answer, such as which competitors serve a specific area. I check each business against the same criteria so you can compare the results side by side.</p></div><div class="detail-grid"><article class="detail-feature reveal"><span class="num">01 / CAPABILITY</span><h3>Competitor research</h3><p>Competitors compared on the points you care about, such as services, pricing and location.</p></article><article class="detail-feature reveal"><span class="num">02 / CAPABILITY</span><h3>Business profile research</h3><p>Company profiles with website, contact and category details.</p></article><article class="detail-feature reveal"><span class="num">03 / CAPABILITY</span><h3>Market and location research</h3><p>Local or regional market information organized by area.</p></article><article class="detail-feature reveal"><span class="num">04 / CAPABILITY</span><h3>Source-linked summaries</h3><p>Every finding includes its source link so you can verify it quickly.</p></article></div></div></section><section class="detail-bottom"><div class="wrap detail-columns"><div class="reveal">
 <h2>What do customer reviews reveal?</h2>
 <p>In a Google Maps research project, I organized public reviews rated one to three stars alongside available business replies. Keeping each reply with its review preserves the context of the complaint.</p>
 <p>See the <a href="/#current-work">review research project</a>. If you already know which businesses you want to target, I can also build a <a href="lead-generation.html">B2B prospect list</a>.</p></div>
