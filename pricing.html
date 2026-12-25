@@ -24,7 +24,56 @@
   ]
 }
 </script>
-</head><body><a href="#main" class="skip-link">Skip to content</a><header class="site-header"><div class="wrap nav"><a class="brand" href="/"><img src="assets/ali-brand-mark.webp" alt="Ali Hasnain logo" width="43" height="43"><span>Ali Hasnain<small>VA SERVICES</small></span></a><button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-items">☰ <span class="sr-only">Toggle navigation</span></button><nav id="nav-items" aria-label="Primary navigation"><a href="services/skip-tracing.html">Skip Tracing</a><a href="/#services">Services</a><a href="pricing.html">Pricing</a><a href="/#reviews">Reviews</a><a class="btn btn-green" href="/#contact">Get Free Sample ↗</a></nav></div></header><main id="main"><section class="detail-hero"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Pricing</span></nav><h1>Skip Tracing &amp; VA Pricing</h1><p>Start with a free sample, then pay only for matched records or move to a monthly plan.</p><div class="detail-actions"><a class="btn btn-green" href="/#contact">Get a Free Sample ↗</a><a class="btn btn-glass" href="services/skip-tracing.html">About Skip Tracing</a></div></div></section><section class="detail-body"><div class="wrap"><div class="reveal"><span class="eyebrow">STARTING RATES</span><h2>Simple pricing, <em>no surprises.</em></h2><p class="lead">These are starting rates. The final quote depends on list size, fields needed and turnaround. You always see the price before work starts.</p></div>
+<link rel="stylesheet" href="/site-nav.css?v=1"></head><body><a href="#main" class="skip-link">Skip to content</a><header id="ah-top"><div class="ah-row">
+<a id="ah-brand" href="/" aria-label="Ali Hasnain home"><img src="/assets/ali-brand-mark.webp" width="44" height="44" alt=""><span>Ali Hasnain<small>VA SERVICES</small></span></a>
+<input type="checkbox" id="ah-switch" aria-controls="ah-links"><label for="ah-switch">Menu</label>
+<nav id="ah-links" aria-label="Primary navigation">
+<a href="/services/skip-tracing.html">Skip Tracing</a>
+<details name="ah-nav"><summary>Services</summary><div class="ah-list">
+<a href="/services/skip-tracing.html">Real Estate Skip Tracing</a>
+<a href="/services/lead-generation.html">Lead Generation</a>
+<a href="/services/real-estate-va.html">Real Estate VA</a>
+<a href="/services/property-lead-research.html">Property Lead Research</a>
+<a href="/services/crm-management.html">CRM Management</a>
+<a href="/services/data-entry.html">Data Entry</a>
+<a href="/services/web-market-research.html">Web &amp; Market Research</a>
+<a href="/services/virtual-assistant.html">Virtual Assistant</a>
+<a href="/services/pdf-conversion.html">PDF Conversion</a>
+<a href="/#services">View All Services</a>
+</div></details>
+<a href="/pricing.html">Pricing</a>
+<details name="ah-nav"><summary>Guides &amp; Tools</summary><div class="ah-list">
+<a href="/skip-tracing-cost.html">Skip Tracing Cost Calculator</a>
+<a href="/skip-tracing-list-template.html">Property List Template</a>
+<a href="/skip-tracing-accuracy.html">Skip Tracing Accuracy Test</a>
+<a href="/absentee-owner-skip-tracing.html">Absentee Owner Guide</a>
+<a href="/llc-skip-tracing.html">LLC Skip Tracing Guide</a>
+<a href="/privacy.html">Privacy Policy</a>
+</div></details>
+<a href="/#quality">How I Check</a><a href="/#reviews">Reviews</a><a href="/#faq">FAQs</a>
+<a id="ah-sample" href="/#contact">Get Free Sample ↗</a>
+</nav></div></header>
+<script>
+(() => {
+  const bar=document.getElementById('ah-top'), toggle=bar.querySelector('#ah-switch');
+  const groups=Array.from(bar.querySelectorAll('details'));
+  function closeMenus(){toggle.checked=false;groups.forEach(g=>g.open=false)}
+  bar.querySelectorAll('a').forEach(a=>{
+    if(!a.hash && a.pathname===location.pathname)a.setAttribute('aria-current','page');
+  });
+  document.addEventListener('click',e=>{if(!bar.contains(e.target)||e.target.closest('a'))closeMenus()});
+  document.addEventListener('focusin',e=>{if(!bar.contains(e.target))closeMenus()});
+  document.addEventListener('keydown',e=>{
+    if(e.key!=='Escape')return;
+    const open=groups.find(g=>g.open);
+    if(open){open.open=false;open.querySelector('summary').focus()}
+    else if(toggle.checked){closeMenus();toggle.focus()}
+  });
+  toggle.onchange=()=>{if(!toggle.checked)closeMenus()};
+  window.addEventListener('pageshow',closeMenus);
+})();
+</script>
+<main id="main"><section class="detail-hero"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Pricing</span></nav><h1>Skip Tracing &amp; VA Pricing</h1><p>Start with a free sample, then pay only for matched records or move to a monthly plan.</p><div class="detail-actions"><a class="btn btn-green" href="/#contact">Get a Free Sample ↗</a><a class="btn btn-glass" href="services/skip-tracing.html">About Skip Tracing</a></div></div></section><section class="detail-body"><div class="wrap"><div class="reveal"><span class="eyebrow">STARTING RATES</span><h2>Simple pricing, <em>no surprises.</em></h2><p class="lead">These are starting rates. The final quote depends on list size, fields needed and turnaround. You always see the price before work starts.</p></div>
 <div class="price-grid pricing-page">
 <article class="price-card"><span class="price-tag">START HERE</span><h3>Free Sample</h3><div class="price-amount">$0</div><p class="price-sub"><span data-c="sample">100</span> records, one time per client</p><ul><li>✓ Your own property list</li><li>✓ Same process as paid work</li><li>✓ Delivered in your format</li><li>✓ No commitment</li></ul><a class="btn btn-outline" href="/#contact">Request sample ↗</a></article>
 <article class="price-card price-popular"><span class="price-tag">MOST CHOSEN</span><h3>Pay Per Match</h3><div class="price-amount"><span data-c="pm_price">$0.25</span><small> / matched record</small></div><p class="price-sub" data-c="pm_sub">$0.18 from 1,001 records · larger projects quoted</p><ul><li>✓ No result, no charge</li><li>✓ Duplicate and bad-record flags</li><li>✓ Landline, wireless and email fields</li><li>✓ Turnaround quoted upfront</li></ul><a class="btn btn-green" href="/#contact">Get a quote ↗</a></article>
