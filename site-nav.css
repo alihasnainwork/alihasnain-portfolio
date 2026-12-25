@@ -35,3 +35,42 @@ html {scroll-padding-top:90px}
  #ah-top .ah-list a {white-space:normal;min-height:44px}
  #ah-top #ah-sample {margin-top:10px}
 }
+
+/* Interior pages share the home hero, button, card and footer styles. */
+.inner-hero .hero-content>*{min-width:0}
+.inner-hero h1{overflow-wrap:anywhere}
+.inner-hero .overline{flex-wrap:wrap}
+.inner-hero .overline a:hover{text-decoration:underline}
+.inner-hero .online-dot{flex:none}
+.inner-hero .dash-task{font-size:14px;min-height:54px;line-height:1.45;font-weight:600}
+.inner-hero .dash-task:hover,.inner-hero .dash-task:focus-visible{color:#007663;background:#f4faf9}
+.inner-hero .dash-task b{font-size:16px}
+.inner-hero .dashboard{width:100%;align-self:center}
+.inner-hero .byline{display:block;color:#badbdc;font-size:13px;margin-top:22px}
+.guide-body{background:var(--pale)}
+.guide-body article{width:min(820px,calc(100% - 44px));margin:auto;overflow-wrap:anywhere}
+.guide-body h2{font-size:clamp(30px,3.2vw,43px);line-height:1.14;letter-spacing:-.05em;margin:1.55em 0 .45em;text-wrap:balance}
+.guide-body article>:first-child{margin-top:0}
+.guide-body p,.guide-body li{color:#38546a;line-height:1.8}
+.guide-body li{margin:.65em 0}
+.guide-body ol,.guide-body ul{padding-left:1.45em}
+.guide-body a:not(.btn){color:#006854;text-decoration:underline;text-underline-offset:4px}
+.guide-body aside,.guide-body form{padding:clamp(18px,4vw,32px);background:white;border-radius:20px;border:1px solid var(--line);box-shadow:0 10px 35px #102b4708;margin:1.5em 0}
+.guide-body aside{border-left:5px solid var(--teal)}
+.guide-body label{display:block;font-weight:650}
+.guide-body input{display:block;padding:12px;width:100%;border:1px solid #97b6b4;border-radius:10px;margin:6px 0 16px}
+.guide-body output{display:block;font-weight:700;color:#006854}
+.guide-body hr{border:0;border-top:1px solid var(--line);margin:2em 0}
+.guide-body table{width:100%;border-collapse:collapse;background:white;font-size:clamp(13px,2vw,16px)}
+.guide-body th,.guide-body td{padding:.7em;text-align:left;border-bottom:1px solid var(--line)}
+.guide-body th{background:var(--navy);color:white}
+.guide-body caption{text-align:left;color:#006854;font-weight:700;margin:1rem 0}
+.guide-body tbody tr:nth-child(even){background:#eaf7f3}
+.guide-body .table-scroll{overflow-x:auto}
+@media(max-width:600px){
+ .guide-body article{width:calc(100% - 30px)}
+ .guide-body table{min-width:520px}
+ .inner-hero .dashboard{padding:18px}
+ .inner-hero .overline{letter-spacing:.1em;font-size:10px;gap:7px}
+ .inner-hero .dash-task{font-size:13px}
+}
