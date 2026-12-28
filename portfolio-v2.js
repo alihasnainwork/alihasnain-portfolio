@@ -273,6 +273,12 @@
       });
       if (!res.ok) throw new Error("bad status");
       form.reset();
+      // Count only an accepted inquiry, without sending any form fields.
+      try {
+        if (typeof window.gtag === "function" && window["ga-disable-G-0MCKJ8H0SX"] === false) {
+          window.gtag("event", "generate_lead", {method: "website_form"});
+        }
+      } catch {}
       status.textContent = "Thank you. Your inquiry was sent and I will reply by email, usually within one business day.";
     } catch (err) {
       status.textContent = "The form could not send. Opening your email app instead.";
@@ -302,7 +308,15 @@
     document.querySelectorAll("[data-calendly]").forEach(function(a){if(/^https:\/\//.test(c.calendly||"")){a.href=c.calendly;a.hidden=false}});
     var wa=String(c.whatsapp||"").replace(/\D/g,"");
     if(wa)document.querySelectorAll('a[href^="https://wa.me/"]').forEach(function(a){
-      a.href=a.href.replace(/wa\.me\/\d+/,"wa.me/"+wa).replace(/\b\d+(-|%20)record/,(c.sample||"100")+"$1record");
+      var url = new URL(a.href);
+      url.pathname = "/" + wa;
+      var message = url.searchParams.get("text");
+      var count = String(c.sample || "100").trim();
+      if (message && /^\d+$/.test(count) && /\b\d+[- ]records?\b/i.test(message)) {
+        var updated = message.replace(/\b\d+(?=[- ]records?\b)/i, count);
+        url.search = "?text=" + encodeURIComponent(updated);
+      }
+      a.href = url.href;
       if(/^[+\d\s]+$/.test(a.textContent.trim()))a.textContent=a.textContent.replace(/\d[\d\s]*\d/,wa);
     });
     if(c.email)document.querySelectorAll('a[href^="mailto:"]').forEach(function(a){
