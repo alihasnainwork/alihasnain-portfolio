@@ -5,7 +5,7 @@
 <meta name="description" content="Compare bulk skip tracing quotes per match, per row or by subscription. Calculate your break-even point and cost per phone result using sample counts."><link rel="canonical" href="https://alihasnainvaservices.site/skip-tracing-cost.html">
 <meta property="og:title" content="How Much Does Real Estate Skip Tracing Cost?"><meta property="og:description" content="Compare bulk skip tracing quotes per match, per row or by subscription. Calculate your break-even point and cost per phone result using sample counts."><meta property="og:url" content="https://alihasnainvaservices.site/skip-tracing-cost.html"><meta property="og:type" content="article"><meta property="og:image" content="https://alihasnainvaservices.site/assets/og-card.jpg">
 <link rel="icon" href="/assets/ali-brand-mark.webp">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"How Much Does Real Estate Skip Tracing Cost?","description":"Compare bulk skip tracing quotes per match, per row or by subscription. Calculate your break-even point and cost per phone result using sample counts.","url":"https://alihasnainvaservices.site/skip-tracing-cost.html","mainEntityOfPage":"https://alihasnainvaservices.site/skip-tracing-cost.html","author":{"@type":"Person","name":"Ali Hasnain","url":"https://alihasnainvaservices.site/"},"inLanguage":"en-US","image":"https://alihasnainvaservices.site/assets/og-card.jpg","datePublished":"2026-12-24","dateModified":"2026-12-25"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"How Much Does Real Estate Skip Tracing Cost?","description":"Compare bulk skip tracing quotes per match, per row or by subscription. Calculate your break-even point and cost per phone result using sample counts.","url":"https://alihasnainvaservices.site/skip-tracing-cost.html","mainEntityOfPage":"https://alihasnainvaservices.site/skip-tracing-cost.html","author":{"@type":"Person","name":"Ali Hasnain","url":"https://alihasnainvaservices.site/"},"inLanguage":"en-US","image":"https://alihasnainvaservices.site/assets/og-card.jpg","datePublished":"2026-12-24","dateModified":"2026-12-30"}</script>
 <link rel="stylesheet" href="/portfolio-v2.css?v=20261223a"><link rel="stylesheet" href="/site-nav.css?v=2"></head><body><header id="ah-top"><div class="ah-row">
 <a id="ah-brand" href="/" aria-label="Ali Hasnain home"><img src="/assets/ali-brand-mark.webp" width="44" height="44" alt=""><span>Ali Hasnain<small>VA SERVICES</small></span></a>
 <input type="checkbox" id="ah-switch" aria-controls="ah-links"><label for="ah-switch">Menu</label>
@@ -62,12 +62,13 @@
 <p>My <a href="/pricing.html">published starting rates</a> are $0.25 per match for up to 1,000 rows and $0.18 for batches of 1,001 to 5,000 records. Ask for a custom quote for 5,001 records or more. A match means at least one phone number or email was found for the owner. Multiple numbers on one matched row still count as one match.</p>
 <h2 id="topic-1">Skip tracing cost calculator</h2>
 <p>Use counts from the same property list for each quote. For a monthly plan, enter the share of the subscription and extra credits you would spend on this batch. No owner data is needed. Calculations stay in your browser.</p>
+<p><strong>Comparing quotes for your list?</strong> Enter each provider’s quoted price. Changing the row count leaves your rate in place. The comparison excludes order minimums. My <a href="/pricing.html">paid batches start at $25</a>. The one-time free sample covers up to 100 records.</p>
 <form id="calc" onsubmit="return false">
 <label>Total property rows<input type="number" required min="1" value="400"></label>
 <label>Matched rows, including email only<input type="number" required min="0" value="300"></label>
 <label>Matched rows with a phone number<input type="number" required min="0" value="250"></label>
 <label>Quoted price per match (USD)<input type="number" required min="0" step="0.001" value="0.25"></label>
-<fieldset style="border:1px solid #c6dfdb;border-radius:12px;min-width:0;padding:16px;margin:12px 0 20px"><legend style="font-weight:750">Compare a second quote</legend><label>Billing method<select id="basis" style="width:100%;padding:10px;border:1px solid #97b6b4;border-radius:10px;margin:6px 0 16px;background:white;color:#172e45"><option value="row">Per submitted row</option><option value="flat">Fixed fee or monthly allocation</option></select></label><label><span id="quote-label">Price per submitted row (USD)</span><input id="other-rate" type="number" required min="0" step="0.001" value="0.20"></label><label>Rows with a phone from the second provider<input type="number" required min="0" value="250"></label></fieldset><output style="white-space:pre-line" aria-live="polite">$75.00 total · 75% matched · $0.30 per row with a phone</output>
+<fieldset style="border:1px solid #c6dfdb;border-radius:12px;min-width:0;padding:16px;margin:12px 0 20px"><legend style="font-weight:750">Compare a second quote</legend><label>Billing method<select id="basis" style="width:100%;padding:10px;border:1px solid #97b6b4;border-radius:10px;margin:6px 0 16px;background:white;color:#172e45"><option value="row">Per submitted row</option><option value="flat">Fixed fee or monthly allocation</option></select></label><label><span id="quote-label">Price per submitted row (USD)</span><input id="other-rate" type="number" required min="0" step="0.001" value="0.20"></label><label>Rows with a phone from the second provider<input type="number" required min="0" value="250"></label></fieldset><output style="white-space:pre-line" aria-live="polite">Enable JavaScript to compare quotes. The example above uses 300 matches at $0.25 each.</output>
 </form>
 <script>
 (()=>{
@@ -84,12 +85,21 @@ if(fields.some(x=>!x.validity.valid||x.valueAsNumber>1e8)||matches>rows||phones>
 const a=matches*rate,b=basis.value==='row'?rows*other:other;
 const tie=rate?b/rate:null;
 const threshold=!rate?(b?'At a zero match rate, the first bill stays at $0.':'Both bills are $0.') : tie>rows+1e-8?'The per-match bill is lower even if every row matches.':Math.abs(tie-Math.round(tie))<1e-8?'Break-even at '+Math.round(tie)+' matched rows.':'The per-match bill becomes higher at '+Math.ceil(tie)+' matched rows.';
+const notes=[];
+if(rows>5000){
+ notes.push('For my service, 5,001 or more rows require a custom quote. The rate entered here is only for comparison.');
+}else{
+ const startingRate=rows>1000?0.18:0.25;
+ if(rate!==startingRate) notes.push('My starting rate for this list size is '+usd(startingRate)+' per match. This comparison uses your entered rate.');
+}
+if(a>0 && a<25) notes.push('The per-match subtotal is below my $25 paid order minimum. Confirm the batch size before ordering.');
 result.textContent=[
-'Per match · '+usd(a)+' total · '+perPhone(a,phones),
+'Comparison before order minimums',
+'Per match · '+usd(a)+' subtotal · '+perPhone(a,phones),
 (100*matches/rows).toFixed(1)+'% matched · '+(matches-phones)+' email only',
-'Second quote · '+usd(b)+' total · '+perPhone(b,otherPhones),
-Math.abs(a-b)<1e-8?'The bills are equal.':(a<b?'Per match':'Second quote')+' costs '+usd(Math.abs(a-b))+' less in total.',
-threshold].join('\n');
+'Second quote · '+usd(b)+' subtotal · '+perPhone(b,otherPhones),
+Math.abs(a-b)<1e-8?'The subtotals are equal.':(a<b?'Per match':'Second quote')+' costs '+usd(Math.abs(a-b))+' less before minimums.',
+threshold,...notes].join('\n');
 }
 basis.addEventListener('change',()=>{document.getElementById('quote-label').textContent=basis.value==='row'?'Price per submitted row (USD)':'Total allocated to this batch (USD)';rateB.value='';total();rateB.focus()});
 form.addEventListener('input',total);total();

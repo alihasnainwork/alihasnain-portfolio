@@ -5,7 +5,7 @@
 <meta name="description" content="Download a free CSV template for US property lists. Keep parcel IDs, unit numbers and mailing addresses intact before you send a skip tracing batch."><link rel="canonical" href="https://alihasnainvaservices.site/skip-tracing-list-template.html">
 <meta property="og:title" content="How to Prepare a US Property List for Skip Tracing"><meta property="og:description" content="Download a free CSV template for US property lists. Keep parcel IDs, unit numbers and mailing addresses intact before you send a skip tracing batch."><meta property="og:url" content="https://alihasnainvaservices.site/skip-tracing-list-template.html"><meta property="og:type" content="article"><meta property="og:image" content="https://alihasnainvaservices.site/assets/og-card.jpg">
 <link rel="icon" href="/assets/ali-brand-mark.webp">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"How to Prepare a US Property List for Skip Tracing","description":"Download a free CSV template for US property lists. Keep parcel IDs, unit numbers and mailing addresses intact before you send a skip tracing batch.","url":"https://alihasnainvaservices.site/skip-tracing-list-template.html","mainEntityOfPage":"https://alihasnainvaservices.site/skip-tracing-list-template.html","author":{"@type":"Person","name":"Ali Hasnain","url":"https://alihasnainvaservices.site/"},"inLanguage":"en-US","image":"https://alihasnainvaservices.site/assets/og-card.jpg","datePublished":"2026-12-24"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"How to Prepare a US Property List for Skip Tracing","description":"Download a free CSV template for US property lists. Keep parcel IDs, unit numbers and mailing addresses intact before you send a skip tracing batch.","url":"https://alihasnainvaservices.site/skip-tracing-list-template.html","mainEntityOfPage":"https://alihasnainvaservices.site/skip-tracing-list-template.html","author":{"@type":"Person","name":"Ali Hasnain","url":"https://alihasnainvaservices.site/"},"inLanguage":"en-US","image":"https://alihasnainvaservices.site/assets/og-card.jpg","datePublished":"2026-12-24","dateModified":"2026-12-30"}</script>
 <link rel="stylesheet" href="/portfolio-v2.css?v=20261223a"><link rel="stylesheet" href="/site-nav.css?v=2"></head><body><header id="ah-top"><div class="ah-row">
 <a id="ah-brand" href="/" aria-label="Ali Hasnain home"><img src="/assets/ali-brand-mark.webp" width="44" height="44" alt=""><span>Ali Hasnain<small>VA SERVICES</small></span></a>
 <input type="checkbox" id="ah-switch" aria-controls="ah-links"><label for="ah-switch">Menu</label>
@@ -68,8 +68,20 @@
 <li><strong>Keep a source date.</strong> Use a format such as 2026-11-03. If two exports disagree, the dates help you decide which record needs another check.</li></ol>
 <h2 id="topic-2">Three checks before sending the list</h2>
 <ul><li>Import ZIP codes and parcel IDs as text. Excel can turn 02108 into 2108. Reopen the exported file and check one leading-zero ZIP.</li>
-<li>Flag duplicates by county and parcel ID, then compare units. Keep two parcels owned by the same LLC. Make a separate owner-level view if you need to avoid contacting the same owner twice.</li>
+<li>Flag possible duplicates by property state, county and parcel ID, then compare units. If any of those identifiers are missing, review the address by hand. Keep two parcels owned by the same LLC. Make a separate owner-level view if you need to avoid contacting the same owner twice.</li>
 <li>Keep a copy of the raw export. If your county publishes scanned tables, check a few rows of the <a href="/services/pdf-conversion.html">PDF to Excel conversion</a> against the originals, particularly where an address wraps onto another line.</li></ul>
+<h3>Which rows should you send for skip tracing?</h3>
+<p>Suppose you combine two county exports. These fictional rows show why the parcel number alone can give you the wrong count.</p>
+<div class="table-scroll" role="region" aria-label="Example property list with repeat parcel IDs" tabindex="0">
+<table><caption>Three rows from a multi-state list</caption>
+<thead><tr><th scope="col">Row ID</th><th scope="col">State</th><th scope="col">County</th><th scope="col">Parcel ID</th><th scope="col">Unit</th></tr></thead>
+<tbody>
+<tr><td>A01</td><td>OH</td><td>Franklin</td><td>0071</td><td>2A</td></tr>
+<tr><td>A02</td><td>PA</td><td>Franklin</td><td>0071</td><td>2A</td></tr>
+<tr><td>A03</td><td>OH</td><td>Franklin</td><td>0071</td><td>2A</td></tr>
+</tbody></table></div>
+<p>Keep A01 and A02. They belong to different states. Compare A03 with A01 using the property address, owner and source date. If both rows describe the same ownership record, send one row and keep a note linking both IDs to the result. If the owner changed, check the latest deed before ordering a trace.</p>
+<p>If one owner appears on multiple parcels, use the <a href="/absentee-owner-skip-tracing.html#topic-2">absentee owner example</a> to count properties and owners separately.</p>
 <h2 id="topic-3">Test the handoff with a small batch</h2>
 <p>Pick records from each county and property type in roughly the same proportions as the full file. Include a few incomplete rows. Ask for the original ID, a match status and separate phone and email columns. If you send 100 IDs, reconcile all 100 when the results come back, including the no-result rows.</p>
 <p>For repeat exports, use the same <a href="/services/data-entry.html">spreadsheet cleanup rules</a> every week. A <a href="/services/real-estate-va.html">real estate VA</a> can compare the next export with your previous list and flag changes before you pay to trace it again.</p>
