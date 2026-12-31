@@ -1,0 +1,5 @@
+row_id,county,parcel_id,property_street,unit,property_city,property_state,property_zip,owner_name,mail_street,mail_city,mail_state,mail_zip,source_date
+1,Franklin,001,10 Example Lane,,Columbus,OH,43215,Elm LLC,PO Box 000,Boston,MA,02108,2026-12-01
+2,Franklin,002,20 Example Lane,,Columbus,OH,43215,Elm LLC,PO Box 000,Boston,MA,02108,2026-12-01
+3,Franklin,003,30 Example Lane,,Columbus,OH,43215,Elm West LLC,PO Box 000,Boston,MA,02108,2026-12-01
+4,Franklin,001,10 Example Lane,,Columbus,OH,43215,Elm LLC,PO Box 000,Boston,MA,02108,2026-12-18
